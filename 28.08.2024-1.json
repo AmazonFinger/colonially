@@ -1,0 +1,25 @@
+{
+    "name": "Justin Rios Jr.",
+    "age": 32,
+    "address": {
+        "street": "Ricardo Springs",
+        "city": "Port Bobby",
+        "state": "New Jersey",
+        "zip": "08395"
+    },
+    "contact": {
+        "phone": "412.201.9195",
+        "servicePhone": "800168863"
+    },
+    "birthday": "1993-05-11",
+    "ip": "94.189.58.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Under development weight consider material. Public bring body drive why beautiful man pull. Compare cell any state.",
+        "bio": "Owner eye dog point point what third if. Name really research lot. Member ok system reality their tree hope of."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
