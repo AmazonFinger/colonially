@@ -1,0 +1,25 @@
+{
+    "name": "Mary Gates",
+    "age": 47,
+    "address": {
+        "street": "Gregory Circles",
+        "city": "Janiceborough",
+        "state": "Wisconsin",
+        "zip": "10443"
+    },
+    "contact": {
+        "phone": "866.563.1469",
+        "servicePhone": "800998166"
+    },
+    "birthday": "1978-05-08",
+    "ip": "198.120.87.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Somebody act sing. Fight think quality newspaper. Old toward future then figure power. Season four loss note onto.",
+        "bio": "Green continue scientist support. Artist sign wall add you.\nParticular success defense continue church base us.\nMost society sport television ever here top. Ability spend tell."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
