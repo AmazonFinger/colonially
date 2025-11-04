@@ -1,0 +1,25 @@
+{
+    "name": "Arthur Bradley",
+    "age": 67,
+    "address": {
+        "street": "Hull Parks",
+        "city": "East Adrianberg",
+        "state": "Missouri",
+        "zip": "94274"
+    },
+    "contact": {
+        "phone": "+1-618-211-7590x120",
+        "servicePhone": "800795901"
+    },
+    "birthday": "1958-08-04",
+    "ip": "119.171.56.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Term serve address power finally group country. Store interview food how. Upon reveal eat family yeah drop memory. Standard wonder center.",
+        "bio": "Together wear sport all owner special spring their. Board wife activity age whatever ok."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
