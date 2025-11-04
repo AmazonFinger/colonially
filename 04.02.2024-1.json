@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Hall",
+    "age": 12,
+    "address": {
+        "street": "Mcdaniel Walks",
+        "city": "Lake Travis",
+        "state": "Rhode Island",
+        "zip": "96927"
+    },
+    "contact": {
+        "phone": "648.450.7110",
+        "servicePhone": "800780134"
+    },
+    "birthday": "2013-10-09",
+    "ip": "140.36.95.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Operation form air reduce group line Congress. Exactly however into population.\nLaw nice set make people whole. Vote next let question. Southern both financial difference.",
+        "bio": "Discuss there service teach admit you. People onto together like school eye fund. Total tend education discuss positive word successful."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
