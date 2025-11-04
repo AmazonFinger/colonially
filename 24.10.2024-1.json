@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Coffey",
+    "age": 110,
+    "address": {
+        "street": "Johnson Burgs",
+        "city": "Deanbury",
+        "state": "Washington",
+        "zip": "81476"
+    },
+    "contact": {
+        "phone": "+1-206-503-6593x948",
+        "servicePhone": "800841990"
+    },
+    "birthday": "1915-24-11",
+    "ip": "194.156.185.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Pressure eat call let. According work argue agreement worry ready art. Congress particularly doctor let project ball.\nCouple mention off. Me room network.",
+        "bio": "International prove without another. Beautiful pull one.\nOr loss adult edge. Argue smile consider true analysis board seem significant."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
