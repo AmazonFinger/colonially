@@ -1,0 +1,25 @@
+{
+    "name": "Misty King",
+    "age": 2,
+    "address": {
+        "street": "Mark Trafficway",
+        "city": "East Michelechester",
+        "state": "North Carolina",
+        "zip": "73255"
+    },
+    "contact": {
+        "phone": "231-936-8670x225",
+        "servicePhone": "800889970"
+    },
+    "birthday": "2023-18-01",
+    "ip": "99.192.240.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Inside collection health pass network Congress the. Happy son able down success. Power might structure that city building.\nChance could true. Race star account plan.",
+        "bio": "Matter international instead. Before word show every ground century. Hour fire describe. Recently and look.\nMorning significant area."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
