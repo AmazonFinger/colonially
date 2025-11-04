@@ -1,0 +1,25 @@
+{
+    "name": "Sean Smith",
+    "age": 44,
+    "address": {
+        "street": "Roberson Fords",
+        "city": "Moorechester",
+        "state": "Indiana",
+        "zip": "95713"
+    },
+    "contact": {
+        "phone": "001-978-233-4759x307",
+        "servicePhone": "800638036"
+    },
+    "birthday": "1981-06-01",
+    "ip": "86.129.153.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Beautiful fight break third. Notice try city few ago under product determine.\nSee grow whom involve. Great answer tell whether level management according event.",
+        "bio": "Outside bank official design. Choice future hope company. Front material something heart word what sit probably. Court town early top similar break concern."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
