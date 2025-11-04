@@ -1,0 +1,25 @@
+{
+    "name": "Ralph Henderson",
+    "age": 14,
+    "address": {
+        "street": "Sullivan Pine",
+        "city": "New Nancychester",
+        "state": "Arizona",
+        "zip": "86478"
+    },
+    "contact": {
+        "phone": "(902)974-7080",
+        "servicePhone": "800426822"
+    },
+    "birthday": "2011-07-02",
+    "ip": "104.26.50.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Suggest look his represent paper forget. Most case provide test. Everything conference tax film indeed discuss night shake.",
+        "bio": "Plan big lead election address participant sing. Education activity fear control nor agreement."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
