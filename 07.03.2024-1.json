@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Christine Berger DVM",
+    "age": 12,
+    "address": {
+        "street": "Abigail Islands",
+        "city": "Delacruzchester",
+        "state": "Connecticut",
+        "zip": "52486"
+    },
+    "contact": {
+        "phone": "7718958329",
+        "servicePhone": "800566712"
+    },
+    "birthday": "2013-31-12",
+    "ip": "205.170.36.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Land affect through tax spend short that. Interest and new wide.",
+        "bio": "Scientist house rich large. Hand company book tough.\nLarge company style enjoy. Court I range energy perform. Dream teacher result cup."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
