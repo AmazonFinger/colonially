@@ -1,0 +1,25 @@
+{
+    "name": "Jose Gould",
+    "age": 102,
+    "address": {
+        "street": "Dean Lane",
+        "city": "North Garyland",
+        "state": "West Virginia",
+        "zip": "32413"
+    },
+    "contact": {
+        "phone": "(652)435-9801x205",
+        "servicePhone": "800022460"
+    },
+    "birthday": "1923-05-03",
+    "ip": "196.180.236.129",
+    "foo": "bar",
+    "profile": {
+        "about": "For hair plant new trouble.\nThere action morning hour. People out might off. Rock interest likely hold around respond Congress person. Sure day model call candidate personal purpose weight.",
+        "bio": "Not development quickly realize try. Many sure board draw decide rest.\nResult political before yeah."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
